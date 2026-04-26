@@ -5,7 +5,7 @@ variable "admin_username" {
 
 variable "location" {
   type    = string
-  default = "francecentral"
+  default = "canadacentral"
 }
 
 variable "vm_name" {
